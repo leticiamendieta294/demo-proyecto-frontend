@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio de Leticia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Leticia Mendieta</h1>
+
+      <!-- Checkbox para controlar el menú responsive -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>Desarrolladora Web Front-End</h2>
+      <p>Apasionada por el diseño accesible, limpio y moderno.</p>
+      <a href="#proyectos" class="boton">Ver mis trabajos</a>
+    </section>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <article>
+        <img src="https://placehold.co/600x400" alt="Foto de Leticia" class="perfil">
+        <p>¡Hola! Soy Leticia, docente y desarrolladora web. Me gusta crear sitios con código claro, semántico y visualmente atractivo. Estoy en constante aprendizaje y me encanta compartir lo que sé.</p>
+      </article>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos recientes</h2>
+      <div class="galeria">
+        <article class="proyecto">
+          <img src="https://placehold.co/600x400" alt="Proyecto 1">
+          <h3>Landing Page de Café</h3>
+          <p>Diseño responsivo con HTML5 y CSS Grid.</p>
+        </article>
+
+        <article class="proyecto">
+          <img src="https://placehold.co/600x400" alt="Proyecto 2">
+          <h3>Blog personal</h3>
+          <p>Estructura semántica y tipografía accesible.</p>
+        </article>
+
+        <article class="proyecto">
+          <img src="https://placehold.co/600x400" alt="Proyecto 3">
+          <h3>Portfolio minimalista</h3>
+          <p>Diseño limpio con flexbox y animaciones suaves.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit" class="boton">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Leticia Mendieta — Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
